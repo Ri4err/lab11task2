@@ -1,0 +1,473 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>ЛР 11 доп</title>
+        <link href="bootstrap.min.css" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <i class="bi bi-code-slash me-2"></i>Лабораторные работы
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#carousel">Работы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#controls">Элементы управления</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">О проекте</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                                Категории
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#"><i class="bi bi-laptop me-2"></i>Frontend</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Контакты</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container my-5">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h1 class="display-5 fw-bold mb-3">Мои лабораторные работы</h1>
+                    <p class="lead text-muted">На этой странице представлены выполненные лабораторные работы по веб-разработке с использованием Bootstrap 5</p>
+                </div>
+            </div>
+            
+            <section id="carousel" class="mb-5">
+                <h2 class="section-title">Выполненные лабораторные</h2>
+                <div id="labCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="2"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="3"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="4"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="5"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="6"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="7"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="8"></button>
+                        <button type="button" data-bs-target="#labCarousel" data-bs-slide-to="9"></button>
+                    </div>
+                    
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-file-earmark-code display-1 mb-3"></i>
+                                        <h4>Основы HTML</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №1</span>
+                                        <span class="lab-badge" style="background-color: #6f42c1;">HTML</span>
+                                        <h5>Основы HTML</h5>
+                                        <p>Изучение базовых тегов HTML, создание структуры веб-страницы. Работа с заголовками, параграфами, списками, ссылками и изображениями.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> HTML5</p>
+                                        <a href="https://ri4err.github.io/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-layout-wtf display-1 mb-3"></i>
+                                        <h4>Верстка DIV</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №2-3</span>
+                                        <span class="lab-badge" style="background-color: #6f42c1;">CSS</span>
+                                        <h5>Верстка с использованием DIV</h5>
+                                        <p>Создание макетов веб-страниц с помощью блочных элементов DIV. Позиционирование элементов, работа с отступами и границами.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> HTML5, CSS3</p>
+                                        <a href="https://ri4err.github.io/lab2task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-braces-asterisk display-1 mb-3"></i>
+                                        <h4>Селекторы CSS</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №4</span>
+                                        <span class="lab-badge" style="background-color: #6f42c1;">CSS</span>
+                                        <h5>Селекторы CSS</h5>
+                                        <p>Изучение различных типов селекторов CSS: классы, идентификаторы, атрибуты, псевдоклассы. Каскадность и специфичность.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> CSS3</p>
+                                        <a href="https://ri4err.github.io/lab4task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-layout-text-sidebar-reverse display-1 mb-3"></i>
+                                        <h4>Flexbox</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №5</span>
+                                        <span class="lab-badge" style="background-color: #6f42c1;">CSS</span>
+                                        <h5>Верстка Flexbox</h5>
+                                        <p>Создание адаптивных макетов с помощью Flexbox. Изучение свойств flex-container и flex-items для выравнивания элементов.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> CSS3 Flexbox</p>
+                                        <a href="https://ri4err.github.io/lab5task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-grid-3x3-gap display-1 mb-3"></i>
+                                        <h4>CSS Grid</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №6</span>
+                                        <span class="lab-badge" style="background-color: #6f42c1;">CSS</span>
+                                        <h5>Верстка Grid</h5>
+                                        <p>Создание сложных сеточных макетов с помощью CSS Grid. Работа с грид-контейнерами, строками, колонками и областями.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> CSS3 Grid</p>
+                                        <a href="https://ri4err.github.io/lab6task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-code-square display-1 mb-3"></i>
+                                        <h4>JavaScript</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №7</span>
+                                        <span class="lab-badge" style="background-color: #fd7e14;">JavaScript</span>
+                                        <h5>Простые скрипты</h5>
+                                        <p>Основы JavaScript: переменные, типы данных, операторы, условия, циклы. Создание простых интерактивных элементов.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> JavaScript ES6</p>
+                                        <a href="https://ri4err.github.io/lab7task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-window-dock display-1 mb-3"></i>
+                                        <h4>DOM</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №8</span>
+                                        <span class="lab-badge" style="background-color: #fd7e14;">JavaScript</span>
+                                        <h5>Работа с DOM</h5>
+                                        <p>Манипуляция элементами страницы через Document Object Model. Поиск элементов, изменение контента, обработка событий.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> JavaScript, DOM API</p>
+                                        <a href="https://ri4err.github.io/lab8task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-clock-history display-1 mb-3"></i>
+                                        <h4>Асинхронность</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №9</span>
+                                        <span class="lab-badge" style="background-color: #fd7e14;">JavaScript</span>
+                                        <h5>Асинхронность в JavaScript</h5>
+                                        <p>Работа с асинхронными операциями: callback функции, промисы, async/await. Запросы к серверу с использованием Fetch API.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> JavaScript, Fetch API</p>
+                                        <a href="https://ri4err.github.io/lab9task1/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-item">
+                            <div class="row g-0">
+                                <div class="col-md-6 carousel-img">
+                                    <div class="text-center">
+                                        <i class="bi bi-lightning-charge display-1 mb-3"></i>
+                                        <h4>jQuery</h4>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="carousel-caption p-4">
+                                        <span class="lab-badge">ЛР №10</span>
+                                        <span class="lab-badge" style="background-color: #0766AD;">jQuery</span>
+                                        <h5>Работа с jQuery</h5>
+                                        <p>Использование библиотеки jQuery для упрощения работы с DOM, анимации, AJAX-запросов и обработки событий.</p>
+                                        <p style="color:black;"><strong>Технологии:</strong> jQuery, JavaScript</p>
+                                        <a href="https://ri4err.github.io/lab10task2/" class="btn btn-view-lab" target="_blank">
+                                            <i class="bi bi-eye me-1"></i> Открыть работу
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#labCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                        <span class="visually-hidden">Предыдущий</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#labCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                        <span class="visually-hidden">Следующий</span>
+                    </button>
+                </div>
+            </section>
+            
+            <section id="controls" class="mb-5">
+                <h2 class="section-title">Элементы управления Bootstrap</h2>
+                
+                <div class="controls-section">
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <h4 class="mb-3">Кнопки</h4>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <button type="button" class="btn btn-primary">Основная</button>
+                                <button type="button" class="btn btn-secondary">Вторичная</button>
+                                <button type="button" class="btn btn-success">Успех</button>
+                                <button type="button" class="btn btn-danger">Опасность</button>
+                                <button type="button" class="btn btn-warning">Предупреждение</button>
+                                <button type="button" class="btn btn-info">Информация</button>
+                                <button type="button" class="btn btn-light">Светлая</button>
+                                <button type="button" class="btn btn-dark">Темная</button>
+                            </div>
+                            
+                            <h4 class="mb-3">Выпадающий список</h4>
+                            <div class="dropdown mb-4">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown">
+                                    Выберите действие
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Действие 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Действие 2</a></li>
+                                    <li><a class="dropdown-item" href="#">Действие 3</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="#">Отдельное действие</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4">
+                            <h4 class="mb-3">Формы</h4>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="exampleInputEmail1" class="form-label">Email адрес</label>
+                                    <input type="email" class="form-control" id="exampleInputEmail1" placeholder="name@example.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="exampleFormControlSelect1" class="form-label">Выберите лабораторную</label>
+                                    <select class="form-select" id="exampleFormControlSelect1">
+                                        <option selected>Выберите из списка...</option>
+                                        <option value="1">Основы HTML</option>
+                                        <option value="2">Верстка DIV</option>
+                                        <option value="3">Селекторы CSS</option>
+                                        <option value="4">Верстка Flexbox</option>
+                                        <option value="5">Верстка Grid</option>
+                                        <option value="6">Простые скрипты</option>
+                                        <option value="7">Работа с DOM</option>
+                                        <option value="8">Асинхронность JS</option>
+                                        <option value="9">Работа с jQuery</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="exampleFormControlTextarea1" class="form-label">Комментарий</label>
+                                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" placeholder="Введите ваш комментарий..."></textarea>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                    <label class="form-check-label" for="exampleCheck1">Согласен с условиями</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Отправить</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-4">
+                            <h4 class="mb-3">Уведомления (Alerts)</h4>
+                            <div class="alert alert-primary" role="alert">
+                                Простое primary уведомление
+                            </div>
+                            <div class="alert alert-success" role="alert">
+                                <h5 class="alert-heading">Успешно!</h5>
+                                Все лабораторные работы успешно выполнены.
+                            </div>
+                            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                                <strong>Внимание!</strong> Срок сдачи следующей лабораторной работы заканчивается через 2 дня.
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4">
+                            <h4 class="mb-3">Прогресс-бар</h4>
+                            <p>Прогресс выполнения всех лабораторных работ:</p>
+                            <div class="progress mb-3">
+                                <div class="progress-bar bg-success" role="progressbar" style="width: 100%">Завершено: 10 из 10</div>
+                            </div>
+                            
+                            <p>Прогресс текущего модуля:</p>
+                            <div class="progress mb-3">
+                                <div class="progress-bar" role="progressbar" style="width: 100%">100%</div>
+                            </div>
+                            
+                            <h4 class="mb-3">Навигация</h4>
+                            <nav aria-label="Навигация по страницам">
+                                <ul class="pagination">
+                                    <li class="page-item disabled">
+                                        <a class="page-link">Назад</a>
+                                    </li>
+                                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                    <li class="page-item">
+                                        <a class="page-link" href="#">Вперед</a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="about" class="mb-5">
+                <h2 class="section-title">О проекте</h2>
+                <div class="row">
+                    <div class="col-md-8">
+                        <p>Данная страница создана для демонстрации выполненных лабораторных работ по предмету "Веб-дизайн". На странице реализованы все требуемые элементы:</p>
+                        <ul>
+                            <li>Адаптивное навигационное меню - с использованием компонента Navbar Bootstrap, которое сворачивается на мобильных устройствах</li>
+                            <li>Карусель с лабораторными работами - содержит описание 10 лабораторных работ с ссылками на их демонстрацию</li>
+                            <li>Элементы управления Bootstrap - кнопки, формы, выпадающие списки, уведомления, прогресс-бары и пагинация</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="card-title">Используемые технологии</h5>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        Bootstrap 5
+                                        <span class="badge bg-primary rounded-pill">v5.3</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        HTML5
+                                        <span class="badge bg-success rounded-pill">✓</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        CSS3
+                                        <span class="badge bg-success rounded-pill">✓</span>
+                                    </li>
+                                    <li class="list-group-item d-flex justify-content-between align-items-center">
+                                        JavaScript
+                                        <span class="badge bg-warning rounded-pill">ES6</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer" id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>Лабораторные работы</h5>
+                        <p>Демонстрационная страница с выполненными лабораторными работами по веб-разработке.</p>
+                    </div>
+                    <div class="col-md-3">
+                        <h5>Контакты</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="bi bi-envelope me-2"></i> student@example.com</li>
+                            <li><i class="bi bi-github me-2"></i> github.com/ri4err</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3">
+                        <h5>Быстрые ссылки</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#carousel" class="text-light text-decoration-none">Карусель работ</a></li>
+                            <li><a href="#controls" class="text-light text-decoration-none">Элементы управления</a></li>
+                            <li><a href="#about" class="text-light text-decoration-none">О проекте</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-3" style="background-color: rgba(255,255,255,0.1);">
+                <div class="text-center">
+                    <p class="mb-0">© 2025 Лабораторные работы. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+        <script src="bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
